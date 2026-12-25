@@ -1,0 +1,175 @@
+{
+    "commands": [
+    {
+        "name": "login",
+        "aliases": [],
+        "usage": "",
+        "description": "save your api key and username"
+    },
+    {
+        "name": "fm",
+        "aliases": [
+        "np"
+        ],
+        "usage": "[user]",
+        "description": "now playing or last played"
+    },
+    {
+        "name": "recent",
+        "aliases": [
+        "r"
+        ],
+        "usage": "[user]",
+        "description": "recent scrobbles"
+    },
+    {
+        "name": "watch",
+        "aliases": [],
+        "usage": "[user]",
+        "description": "live song updates"
+    },
+    {
+        "name": "ta",
+        "aliases": [
+        "topartists",
+        "artists"
+        ],
+        "usage": "[period] [user]",
+        "description": "top artists"
+    },
+    {
+        "name": "tab",
+        "aliases": [
+        "topalbums",
+        "abl"
+        ],
+        "usage": "[period] [user]",
+        "description": "top albums"
+    },
+    {
+        "name": "tt",
+        "aliases": [
+        "toptracks"
+        ],
+        "usage": "[period] [user]",
+        "description": "top tracks"
+    },
+    {
+        "name": "artist",
+        "aliases": [
+        "a"
+        ],
+        "usage": "[artist]",
+        "description": "artist info"
+    },
+    {
+        "name": "album",
+        "aliases": [
+        "ab"
+        ],
+        "usage": "[album]",
+        "description": "album info"
+    },
+    {
+        "name": "track",
+        "aliases": [
+        "tr"
+        ],
+        "usage": "[track]",
+        "description": "track info"
+    },
+    {
+        "name": "search",
+        "aliases": [
+        "sr",
+        "find"
+        ],
+        "usage": "<words>",
+        "description": "search tracks"
+    },
+    {
+        "name": "profile",
+        "aliases": [
+        "stats"
+        ],
+        "usage": "[user]",
+        "description": "scrobble total"
+    },
+    {
+        "name": "lfm",
+        "aliases": [
+        "lastfm"
+        ],
+        "usage": "[user]",
+        "description": "profile link"
+    },
+    {
+        "name": "help",
+        "aliases": [
+        "h"
+        ],
+        "usage": "",
+        "description": "list commands"
+    },
+    {
+        "name": "quit",
+        "aliases": [
+        "exit",
+        "q"
+        ],
+        "usage": "",
+        "description": "leave the prompt"
+    }
+    ],
+    "periods": {
+        "weekly": [
+        "w",
+        "week"
+        ],
+        "monthly": [
+        "m",
+        "month"
+        ],
+        "quarterly": [
+        "q",
+        "quarter"
+        ],
+        "half": [
+        "h"
+        ],
+        "yearly": [
+        "y",
+        "year"
+        ],
+        "alltime": [
+        "a",
+        "all",
+        "overall"
+        ]
+    },
+    "genres": [
+    "pop",
+    "rock",
+    "hip-hop",
+    "rap",
+    "country",
+    "electronic",
+    "dance",
+    "house",
+    "drum & bass",
+    "jazz",
+    "classical",
+    "opera",
+    "indie",
+    "punk",
+    "metal",
+    "hardcore",
+    "phonk",
+    "disco",
+    "reggae",
+    "latin",
+    "k-pop",
+    "gospel",
+    "instrumental"
+    ]
+}
